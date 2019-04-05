@@ -1,3 +1,14 @@
 * <a href="https://github.com/georgezhou314/Spring/wiki/%E5%9F%BA%E4%BA%8EXML%E9%85%8D%E7%BD%AEBean%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F">Spring项目的最基本xml配置</a>
-* <a href="https://github.com/georgezhou314/Spring/wiki/%E5%9F%BA%E4%BA%8EXML%E9%85%8D%E7%BD%AEBean%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F">基于xml配置Bean</a>
-* <a href="https://github.com/georgezhou314/Spring/wiki/%E5%9F%BA%E4%BA%8EJava%E5%92%8C%E6%B3%A8%E8%A7%A3%E9%85%8D%E7%BD%AEBean%E7%9A%84%E6%96%B9%E6%B3%95">基于Java和注解进行Bean配置</a>
+
+## IoC
+
+  * <a href="https://github.com/georgezhou314/Spring/wiki/%E5%9F%BA%E4%BA%8EXML%E9%85%8D%E7%BD%AEBean%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F">基于xml配置Bean</a>
+
+  * <a href="https://github.com/georgezhou314/Spring/wiki/%E5%9F%BA%E4%BA%8EJava%E5%92%8C%E6%B3%A8%E8%A7%A3%E9%85%8D%E7%BD%AEBean%E7%9A%84%E6%96%B9%E6%B3%95">基于Java和注解进行Bean配置</a>
+
+## SpringMVC
+
+* <a href="https://github.com/georgezhou314/Spring/wiki/Spring%E4%BD%BF%E7%94%A8ThymeLeaf%E6%A8%A1%E6%9D%BF%E9%85%8D%E7%BD%AE">Spring使用ThymeLeaf模板配置</a>
+* <a href="https://github.com/georgezhou314/Spring/wiki/SpringMVC%E5%A4%84%E7%90%86%E4%B8%AD%E6%96%87%E4%B9%B1%E7%A0%81">SpringMVC处理中文乱码</a>
+* <a href="https://github.com/georgezhou314/Spring/wiki/SpringMVC%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E9%85%8D%E7%BD%AE%E5%8F%8A%E4%BD%BF%E7%94%A8">SpringMVC文件上传配置及使用</a>
+
