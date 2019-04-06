@@ -9,6 +9,8 @@
 * [Spring AOP](https://github.com/georgezhou314/Spring/wiki/Spring%E3%80%80AOP)
 ## 数据库
 * [配置MySQL数据库](https://github.com/georgezhou314/Spring/wiki/%E9%85%8D%E7%BD%AEJDBC%E6%95%B0%E6%8D%AE%E5%BA%93)
+## 测试
+* [Spring中的Junit测试](https://github.com/georgezhou314/Spring/wiki/Spring%E4%B8%AD%E7%9A%84Junit%E6%B5%8B%E8%AF%95)
 ## SpringMVC
 
 * <a href="https://github.com/georgezhou314/Spring/wiki/Spring%E4%BD%BF%E7%94%A8ThymeLeaf%E6%A8%A1%E6%9D%BF%E9%85%8D%E7%BD%AE">Spring使用ThymeLeaf模板配置</a>
