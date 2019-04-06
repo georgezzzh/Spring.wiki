@@ -7,7 +7,8 @@
   * <a href="https://github.com/georgezhou314/Spring/wiki/%E5%9F%BA%E4%BA%8EJava%E5%92%8C%E6%B3%A8%E8%A7%A3%E9%85%8D%E7%BD%AEBean%E7%9A%84%E6%96%B9%E6%B3%95">基于Java和注解进行Bean配置</a>
 ## AOP
 * [Spring AOP](https://github.com/georgezhou314/Spring/wiki/Spring%E3%80%80AOP)
-
+## 数据库
+* [配置MySQL数据库](https://github.com/georgezhou314/Spring/wiki/%E9%85%8D%E7%BD%AEJDBC%E6%95%B0%E6%8D%AE%E5%BA%93)
 ## SpringMVC
 
 * <a href="https://github.com/georgezhou314/Spring/wiki/Spring%E4%BD%BF%E7%94%A8ThymeLeaf%E6%A8%A1%E6%9D%BF%E9%85%8D%E7%BD%AE">Spring使用ThymeLeaf模板配置</a>
