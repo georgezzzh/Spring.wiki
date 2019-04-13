@@ -1,4 +1,4 @@
-* <a href="https://github.com/georgezhou314/Spring/wiki/%E5%9F%BA%E4%BA%8EXML%E9%85%8D%E7%BD%AEBean%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F">Spring项目的最基本xml配置</a>
+* <a href="https://github.com/georgezhou314/Spring/wiki/%E5%BB%BA%E7%AB%8BSpring%E9%A1%B9%E7%9B%AE%E6%9C%80%E5%9F%BA%E7%A1%80%E7%9A%84web.xml%E9%85%8D%E7%BD%AE">Spring项目的最基本xml配置</a>
 
 ## IoC
 
