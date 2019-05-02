@@ -12,6 +12,7 @@
 * [JDBC数据库详解](https://github.com/georgezhou314/Spring/blob/master/wiki/SpringJDBC%E8%AF%A6%E8%A7%A3.md)
 ## 测试
 * [Spring中的Junit测试](https://github.com/georgezhou314/Spring/blob/master/wiki/Spring%E4%B8%AD%E6%B5%8B%E8%AF%95%E7%9A%84%E6%96%B9%E6%B3%95.md)
+* [RestTemplate测试](https://github.com/georgezhou314/Spring/blob/master/wiki/SpringMVC%20Rest%E6%B5%8B%E8%AF%95.md)
 ## 事务管理
 * [Spring事务管理配置](https://github.com/georgezhou314/Spring/blob/master/wiki/Spring%E4%BA%8B%E5%8A%A1%E7%AE%A1%E7%90%86.md)
 ## Cache
