@@ -20,6 +20,7 @@
 ### 请求
 * [RequestController其他参数入参](https://github.com/georgezhou314/Spring/blob/master/wiki/Request-Controller%E6%96%B9%E6%B3%95%E7%9A%84%E5%85%B6%E4%BB%96%E5%85%A5%E5%8F%82.md)
 * [RequestController数据入参](https://github.com/georgezhou314/Spring/blob/master/wiki/Request-Controller%E6%96%B9%E6%B3%95%E7%9A%84%E6%95%B0%E6%8D%AE%E5%85%A5%E5%8F%82.md)
+* [数据验证与格式化](https://github.com/georgezhou314/Spring/blob/master/wiki/Request-%E6%95%B0%E6%8D%AE%E9%AA%8C%E8%AF%81%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96.md)
 ### 响应
 * [普通数据响应](https://github.com/georgezhou314/Spring/blob/master/wiki/Response.md)
 ### Other
