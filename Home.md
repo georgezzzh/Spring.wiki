@@ -25,7 +25,6 @@
 ### 响应
 * [普通数据响应](https://github.com/georgezhou314/Spring/blob/master/wiki/Response.md)
 ### Other
-* <a href="https://github.com/georgezhou314/Spring/wiki/Spring%E4%BD%BF%E7%94%A8ThymeLeaf%E6%A8%A1%E6%9D%BF%E9%85%8D%E7%BD%AE">Spring使用ThymeLeaf模板配置</a>
-* <a href="https://github.com/georgezhou314/Spring/wiki/SpringMVC%E5%A4%84%E7%90%86%E4%B8%AD%E6%96%87%E4%B9%B1%E7%A0%81">SpringMVC处理中文乱码</a>
-* <a href="https://github.com/georgezhou314/Spring/wiki/SpringMVC%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E9%85%8D%E7%BD%AE%E5%8F%8A%E4%BD%BF%E7%94%A8">SpringMVC文件上传配置及使用</a>
-
+* [Spring使用ThymeLeaf模板配置](https://github.com/georgezhou314/Spring/blob/master/wiki/SpringMVC%E4%BD%BF%E7%94%A8ThymeLeaf%E6%A8%A1%E6%9D%BF%E9%85%8D%E7%BD%AE.md)
+* [中文乱码](https://github.com/georgezhou314/Spring/blob/master/wiki/SpringMVC%E5%A4%84%E7%90%86%E4%B8%AD%E6%96%87%E4%B9%B1%E7%A0%81%E9%97%AE%E9%A2%98.md)
+* [文件上传](https://github.com/georgezhou314/Spring/blob/master/wiki/SpringMVC%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0.md)
