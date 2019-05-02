@@ -2,9 +2,8 @@
 
 ## IoC
 
-  * [https://github.com/georgezhou314/Spring/blob/master/wiki/%E5%9F%BA%E4%BA%8EXML%E9%85%8D%E7%BD%AEBean%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F.md](基于xml配置Bean)
-
-  * [https://github.com/georgezhou314/Spring/blob/master/wiki/%E5%9F%BA%E4%BA%8E%E6%B3%A8%E8%A7%A3%26JavaConfig%E7%9A%84%E9%85%8D%E7%BD%AEBean%E7%9A%84%E6%96%B9%E6%B3%95.md](基于Java和注解进行Bean配置)
+  * [基于xml的Bean配置](https://github.com/georgezhou314/Spring/blob/master/wiki/%E5%9F%BA%E4%BA%8EXML%E9%85%8D%E7%BD%AEBean%E7%9A%84%E4%B8%89%E7%A7%8D%E6%96%B9%E5%BC%8F.md)
+  * [基于Java和注解进行Bean配置](https://github.com/georgezhou314/Spring/blob/master/wiki/%E5%9F%BA%E4%BA%8E%E6%B3%A8%E8%A7%A3%26JavaConfig%E7%9A%84%E9%85%8D%E7%BD%AEBean%E7%9A%84%E6%96%B9%E6%B3%95.md)
 ## AOP
 * [Spring AOP](https://github.com/georgezhou314/Spring/blob/master/wiki/AspectJ%E5%AE%9E%E7%8E%B0%E7%9A%84AOP.md)
 ## 数据库
