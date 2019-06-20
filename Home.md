@@ -25,6 +25,8 @@
 ### 响应
 * [普通数据响应](https://github.com/georgezhou314/Spring/blob/master/wiki/Response.md)
 * [响应Excel文件](https://github.com/georgezhou314/Spring/blob/master/wiki/Spring%20MVC%E5%93%8D%E5%BA%94Excel%E8%A1%A8%E6%A0%BC%E8%A7%86%E5%9B%BE.md)
+### 日志
+* [log4j](https://github.com/georgezhou314/Spring/blob/master/wiki/%E6%97%A5%E5%BF%97-log4j2%20%E4%B8%8E%20SLF4j.md)
 ### Other
 * [Spring使用ThymeLeaf模板配置](https://github.com/georgezhou314/Spring/blob/master/wiki/SpringMVC%E4%BD%BF%E7%94%A8ThymeLeaf%E6%A8%A1%E6%9D%BF%E9%85%8D%E7%BD%AE.md)
 * [中文乱码](https://github.com/georgezhou314/Spring/blob/master/wiki/SpringMVC%E5%A4%84%E7%90%86%E4%B8%AD%E6%96%87%E4%B9%B1%E7%A0%81%E9%97%AE%E9%A2%98.md)
